@@ -1,5 +1,5 @@
 {
-  "version": "8.0.441",
-  "worker": "./otg-service-worker-v8441.js",
-  "message": "Quick Race Report after each saved TET2 race: pre-save historical average, precise difference and previous car best; record celebrations unchanged."
+  "version": "8.0.442",
+  "worker": "./otg-service-worker-v8442.js",
+  "message": "Optional END MY SESSION in TET2 Race Control and Records Racing Reports; 3-hour automatic inactivity preserved. Tournament slot stays open."
 }
