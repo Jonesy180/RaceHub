@@ -1,0 +1,13 @@
+/* v8.0.441 · read-only feedback after confirmed official result bank */
+.t2-quick-mask441{position:fixed;inset:0;z-index:12020;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(3,8,19,.9);overflow:auto;overscroll-behavior:contain}
+.t2-quick-card441{width:min(100%,480px);max-height:94dvh;overflow:auto;border:1px solid #26d9ef;border-radius:18px;background:linear-gradient(165deg,#112b43,#070d18 65%);box-shadow:0 0 45px #02c9e74b;color:#edfaff;padding:18px 15px 15px;text-align:center}
+.t2-quick-card441 h2{font-size:clamp(19px,5.5vw,27px);letter-spacing:.06em;margin:14px 0;color:#a9f6ff}
+.t2-quick-top441{font-size:11px;letter-spacing:.08em;display:flex;justify-content:space-between;color:#92dded}.t2-quick-top441 b{color:#5af5a9}
+.t2-quick-details441{text-align:left}.t2-quick-row441{background:#0a1725;border:1px solid #2a5668;border-radius:12px;padding:12px;margin:9px 0}
+.t2-quick-car441{font-size:13px;font-weight:800;color:white;margin:0 0 12px;overflow-wrap:anywhere}
+.t2-quick-metrics441{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.t2-quick-metrics441 span{font-size:9px;letter-spacing:.02em;color:#98b7c8;background:#142638;padding:9px 5px;border-radius:8px;text-align:center}.t2-quick-metrics441 b{display:block;font-size:clamp(11px,3vw,15px);color:white;letter-spacing:0;margin-top:4px;overflow-wrap:anywhere}
+.t2-quick-metrics441 span:first-child b{color:#77f6ff}.t2-quick-delta441{margin:12px 0 4px;text-align:center;font-size:16px;font-weight:900}.t2-quick-delta441 .is-faster{color:#5df3ab}.t2-quick-delta441 .is-slower{color:#ffb285}.t2-quick-delta441 .is-equal{color:#ecedab}.t2-quick-delta441 .no-average{color:#a7bdc8;font-size:13px}
+.t2-quick-context441{text-align:center;font-size:10px;color:#90abb8;margin:8px 0 0}
+.t2-quick-card441>button{margin:12px auto 0;width:100%;border:none;border-radius:9px;background:#04c9df;color:#061722;padding:14px;font-size:13px;font-weight:900;letter-spacing:.045em;cursor:pointer}
+.t2-record-info439 .t2-quick-details441{margin-top:12px}.t2-quick-details441.is-embedded .t2-quick-row441{padding:9px;margin:6px 0}.t2-quick-details441.is-embedded .t2-quick-metrics441 span{font-size:8px;padding:5px 3px}.t2-quick-details441.is-embedded .t2-quick-metrics441 b{font-size:12px}.t2-quick-details441.is-embedded .t2-quick-delta441{font-size:13px;margin:7px 0 0}
+@media(max-width:350px){.t2-quick-card441{padding:12px}.t2-quick-metrics441{gap:3px}.t2-quick-metrics441 span{font-size:8px;padding:6px 2px}}

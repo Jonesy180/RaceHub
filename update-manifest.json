@@ -1,5 +1,5 @@
 {
-  "version": "8.0.440",
-  "worker": "./otg-service-worker-v8440.js",
-  "message": "Native OTG Festival/Pick My Drive/Custom racing/League adaptive result context, reusing existing proven save handlers."
+  "version": "8.0.441",
+  "worker": "./otg-service-worker-v8441.js",
+  "message": "Quick Race Report after each saved TET2 race: pre-save historical average, precise difference and previous car best; record celebrations unchanged."
 }
