@@ -1,1 +1,1 @@
-{"version": "8.0.445", "worker": "./otg-service-worker-v8445.js", "message": "Single end-of-session report; preserve racing history."}
+{"version": "8.0.446", "worker": "./otg-service-worker-v8446.js", "message": "The Cut read-only preflight"}
