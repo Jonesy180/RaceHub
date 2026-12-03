@@ -1,0 +1,1 @@
+OTG MAIN 8.0.445: End My Session confirms, saves the boundary, and shows one final report. TET2 no longer renders the separate Journey report behind the modal. Journey reports remain available. No racing data migration. Phone test required.
