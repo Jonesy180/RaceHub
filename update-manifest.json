@@ -1,5 +1,1 @@
-{
-  "version": "8.0.442",
-  "worker": "./otg-service-worker-v8442.js",
-  "message": "Optional END MY SESSION in TET2 Race Control and Records Racing Reports; 3-hour automatic inactivity preserved. Tournament slot stays open."
-}
+{"version": "8.0.443", "worker": "./otg-service-worker-v8443.js", "message": "Smart Track Draw for new TET2 slots from 6; existing draws protected."}
