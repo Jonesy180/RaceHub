@@ -1,1 +1,1 @@
-{"version": "8.0.461", "worker": "./otg-service-worker-v8461.js", "message": "Shared Garage history and PBs from official TET2 banks, plus Pit Wall time formatting. No racing data migration."}
+{"version": "8.0.462", "worker": "./otg-service-worker-v8462.js", "message": "Visible persistent track draw and Swiss Cup shared course. Existing race data and locked tracks unchanged."}
