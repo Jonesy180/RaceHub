@@ -1,1 +1,1 @@
-{"version": "8.0.460", "worker": "./otg-service-worker-v8460.js", "message": "Private Random Rewards archive, clean slate; racing data unchanged."}
+{"version": "8.0.461", "worker": "./otg-service-worker-v8461.js", "message": "Shared Garage history and PBs from official TET2 banks, plus Pit Wall time formatting. No racing data migration."}
